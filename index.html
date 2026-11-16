@@ -297,7 +297,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-4">
 
       <!-- Research statement — placeholder, final copy pending from Jack.
-           Framing and phrases drawn from the OSF preprint (p9yre_v4). -->
+           Framing and phrases drawn from the OSF preprint (p9yre_v5). -->
       <section class="bg-white card-surface p-8 lg:p-10" aria-labelledby="research-heading">
         <h2 id="research-heading" class="text-sm font-semibold tracking-wide uppercase text-[#8C5637] mb-4">
           Research
@@ -400,12 +400,12 @@
             <span class="text-xs text-gray-300">·</span>
             <span class="text-xs text-gray-400"><em>Military Psychology</em></span>
           </div>
-          <a href="https://doi.org/10.31234/osf.io/p9yre_v4" target="_blank" rel="noopener noreferrer" class="block mb-3" style="align-self:flex-start;">
+          <a href="https://doi.org/10.31234/osf.io/p9yre_v5" target="_blank" rel="noopener noreferrer" class="block mb-3" style="align-self:flex-start;">
             <img src="assets/images/osf-logo.png" alt="Open Science Framework" width="400" height="150" style="height:36px;width:auto;" loading="lazy" decoding="async">
           </a>
           <p class="text-sm font-bold text-black leading-snug mb-2">A single-arm longitudinal pilot study of Brazilian Jiu-Jitsu as a mental health intervention for combat veterans with military-connected disabilities</p>
           <p class="text-xs text-gray-400 mb-4">Kaufman JR, Evans WR, Haley RW, Cullum CM</p>
-          <a href="https://doi.org/10.31234/osf.io/p9yre_v4" target="_blank" rel="noopener noreferrer"
+          <a href="https://doi.org/10.31234/osf.io/p9yre_v5" target="_blank" rel="noopener noreferrer"
              class="inline-flex items-center gap-1 text-xs font-bold tracking-wide uppercase text-[#8C5637] bg-[#8C5637]/10 border border-[#8C5637]/25 px-2 py-1 shadow-[0_2px_0_0_rgba(140,86,55,0.25)] hover:shadow-none hover:translate-y-px transition-all duration-100" style="align-self:flex-start;">
             <!-- Open Access lock (public-domain symbol), drawn in the page's accent colour -->
             <svg viewBox="0 0 16 24" width="9" height="13" aria-hidden="true" focusable="false">
@@ -457,19 +457,53 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════
-         UPCOMING — talks and events. Move each item to the CV-only
-         record once its date passes, or the page reads as stale.
+         TALKS — upcoming and recent. When an upcoming date passes,
+         move it to Recent. Keep Recent to the last one or two items;
+         older talks live on the CV only.
     ════════════════════════════════════════════════════════════ -->
-    <section class="bg-white card-surface p-8 lg:p-10" aria-labelledby="upcoming-heading">
-      <h2 id="upcoming-heading" class="text-sm font-semibold tracking-wide uppercase text-[#8C5637] mb-4">
-        Upcoming Talks &amp; Events
+    <section class="bg-white card-surface p-8 lg:p-10" aria-labelledby="talks-heading">
+      <h2 id="talks-heading" class="text-sm font-semibold tracking-wide uppercase text-[#8C5637] mb-4">
+        Talks &amp; Events
       </h2>
-      <ul class="border-t border-black">
+
+      <h3 id="upcoming-heading" class="text-xs font-semibold tracking-wide uppercase text-gray-400 mb-2">Upcoming</h3>
+      <ul class="border-t border-black mb-8" aria-labelledby="upcoming-heading">
         <li class="pt-4 flex flex-wrap items-start gap-4">
 
           <!-- Date block -->
-          <time datetime="2026-10-23" class="flex-shrink-0 border-l-4 border-l-[#8C5637] pl-4">
-            <span class="text-xs font-semibold tracking-wide uppercase text-[#8C5637] block">Oct</span>
+          <time datetime="2027-04-17T09:00-04:00" class="flex-shrink-0 w-28 border-l-4 border-l-[#8C5637] pl-4">
+            <span class="text-xs font-semibold tracking-wide uppercase text-[#8C5637] block">Apr</span>
+            <span class="text-2xl lg:text-3xl font-display font-black leading-none text-black block">17</span>
+            <span class="text-xs text-gray-400 block mt-1">2027</span>
+          </time>
+
+          <!-- Details -->
+          <div class="flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-xs font-semibold tracking-wide uppercase text-[#8C5637]">Symposium Speaker</span>
+              <span class="text-xs text-gray-300">·</span>
+              <span class="text-xs text-gray-400">Society of Behavioral Medicine · Atlanta, GA · 9:00&ndash;9:50 AM ET</span>
+            </div>
+            <p class="text-base lg:text-lg font-bold text-black leading-snug mb-2">"Reconstructing Military Identity in Veterans: Finding Community, Fostering Trust and Re&#8209;animation"</p>
+            <p class="text-sm text-gray-600 leading-snug mb-4">
+              Part of the symposium "Military Identity in Transition: Formation, Disruption, and
+              Reconstruction" with Maurice Alsing and Jordan Ellis, at SBM's 48th Annual Meeting &amp;
+              Scientific Sessions.
+            </p>
+            <a href="https://www.sbm.org/events/annual-meeting" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1 text-xs font-bold tracking-wide uppercase text-[#8C5637] bg-[#8C5637]/10 border border-[#8C5637]/25 px-2 py-1 shadow-[0_2px_0_0_rgba(140,86,55,0.25)] hover:shadow-none hover:translate-y-px transition-all duration-100">Event Details →</a>
+          </div>
+
+        </li>
+      </ul>
+
+      <h3 id="recent-heading" class="text-xs font-semibold tracking-wide uppercase text-gray-400 mb-2">Recent</h3>
+      <ul class="border-t border-black" aria-labelledby="recent-heading">
+        <li class="pt-4 flex flex-wrap items-start gap-4">
+
+          <!-- Date block (gray rule marks it as past) -->
+          <time datetime="2026-10-23" class="flex-shrink-0 w-28 border-l-4 border-l-gray-300 pl-4">
+            <span class="text-xs font-semibold tracking-wide uppercase text-gray-500 block">Oct</span>
             <span class="text-2xl lg:text-3xl font-display font-black leading-none text-black block">23</span>
             <span class="text-xs text-gray-400 block mt-1">2026</span>
           </time>
@@ -482,12 +516,10 @@
               <span class="text-xs text-gray-400">MCON Health · Las Vegas, NV</span>
             </div>
             <p class="text-base lg:text-lg font-bold text-black leading-snug mb-2">"Performance Without Limits: Strategies for Mind, Body, and Mission"</p>
-            <p class="text-sm text-gray-600 leading-snug mb-4">
+            <p class="text-sm text-gray-600 leading-snug">
               A one-day summit on brain health, mental health, care delivery, and suicide prevention for
               veterans, service members, and military families, held as part of MCON Live 2026.
             </p>
-            <a href="https://mcon.live/schedule/mcon-health" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1 text-xs font-bold tracking-wide uppercase text-[#8C5637] bg-[#8C5637]/10 border border-[#8C5637]/25 px-2 py-1 shadow-[0_2px_0_0_rgba(140,86,55,0.25)] hover:shadow-none hover:translate-y-px transition-all duration-100">Event Details →</a>
           </div>
 
         </li>
